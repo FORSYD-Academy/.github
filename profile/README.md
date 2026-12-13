@@ -1,12 +1,12 @@
-<div align="center"> <a href="https://github.com/Yuri-Sidney-Forjaz"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1400&color=F85149&center=true&vCenter=true&width=920&height=50&lines=FORSYD+Academy+%E2%80%94+Engenharia+a+Partir+dos+Primeiros+Princ%C3%ADpios;Especifica%C3%A7%C3%A3o+Formal+%E2%86%92+Implementa%C3%A7%C3%A3o+do+Zero+%E2%86%92+Verifica%C3%A7%C3%A3o;Acervo+T%C3%A9cnico+Modular+de+Longo+Prazo+%28T0+a+T25%29" alt="FORSYD Academy" /> </a> </div>
+<div align="center"> <a href="https://github.com/YuriSidneyForjaz"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1400&color=F85149&center=true&vCenter=true&width=920&height=50&lines=FORSYD+Academy+%E2%80%94+Engenharia+a+Partir+dos+Primeiros+Princ%C3%ADpios;Especifica%C3%A7%C3%A3o+Formal+%E2%86%92+Implementa%C3%A7%C3%A3o+do+Zero+%E2%86%92+Verifica%C3%A7%C3%A3o;Acervo+T%C3%A9cnico+Modular+de+Longo+Prazo+%28T0+a+T25%29" alt="FORSYD Academy" /> </a> </div>
 
-<div align="center"> <img src="https://img.shields.io/badge/Arquitetura-v1.3-DA3633?style=flat-square&labelColor=161B22" alt="Arquitetura v1.3" /> <img src="https://img.shields.io/badge/Escopo-26%20Tiers%20(T0--T25)-30363D?style=flat-square&labelColor=161B22" alt="26 Tiers" /> <img src="https://img.shields.io/badge/Foco%20Ativo-T0--LOG--01-B62324?style=flat-square&labelColor=161B22" alt="Foco Ativo" /> <img src="https://img.shields.io/badge/Formato-Markdown%20%2B%20Git-30363D?style=flat-square&labelColor=161B22" alt="Markdown e Git" /> <a href="https://github.com/Yuri-Sidney-Forjaz"> <img src="https://img.shields.io/badge/Mantenedor-Yuri%20Sidney%20Forjaz-F85149?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="Mantenedor" /> </a> </div>
+<div align="center"> <img src="https://img.shields.io/badge/Arquitetura-v1.3-DA3633?style=flat-square&labelColor=161B22" alt="Arquitetura v1.3" /> <img src="https://img.shields.io/badge/Escopo-26%20Tiers%20(T0--T25)-30363D?style=flat-square&labelColor=161B22" alt="26 Tiers" /> <img src="https://img.shields.io/badge/Foco%20Ativo-T0--LOG--01-B62324?style=flat-square&labelColor=161B22" alt="Foco Ativo" /> <img src="https://img.shields.io/badge/Formato-Markdown%20%2B%20Git-30363D?style=flat-square&labelColor=161B22" alt="Markdown e Git" /> <a href="https://github.com/YuriSidneyForjaz"> <img src="https://img.shields.io/badge/Mantenedor-Yuri%20Sidney%20Forjaz-F85149?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="Mantenedor" /> </a> </div>
 
 <br>
 
 # FORSYD Academy
 
-Acervo técnico independente de longo prazo dedicado à documentação formal, análise de modos de falha e implementação de sistemas computacionais a partir dos primeiros princípios. Idealizado e mantido por [Yuri Sidney Forjaz](https://github.com/Yuri-Sidney-Forjaz).
+Acervo técnico independente de longo prazo dedicado à documentação formal, análise de modos de falha e implementação de sistemas computacionais a partir dos primeiros princípios. Idealizado e mantido por [Yuri Sidney Forjaz](https://github.com/YuriSidneyForjaz).
 
 > \[!NOTE\] **Estado Real do Projeto:** Este repositório é uma obra plurianual em construção incremental a partir do `Tier 0`. Os cursos listados abaixo representam o mapa técnico oficial de execução; cada repositório é criado e vinculado apenas quando entra em desenvolvimento ativo.
 
@@ -171,4 +171,4 @@ Após a consolidação do Bloco I, o currículo ramifica em quatro trilhas paral
 * **Engenharia de Software Determinística e Local-First:** [github.com/FORSYD-Systems](https://github.com/FORSYD-Systems)
 * **Computação Científica e Sistemas Ciberfísicos:** [github.com/FORSYD-Labs](https://github.com/FORSYD-Labs)
 * **Prática, Estudos Dirigidos e Protótipos Pessoais:** [github.com/FORSYD-Field](https://github.com/FORSYD-Field)
-* **Perfil Mestre e Formação Acadêmica:** [github.com/Yuri-Sidney-Forjaz](https://github.com/Yuri-Sidney-Forjaz)
+* **Perfil Mestre e Formação Acadêmica:** [github.com/YuriSidneyForjaz](https://github.com/YuriSidneyForjaz)
